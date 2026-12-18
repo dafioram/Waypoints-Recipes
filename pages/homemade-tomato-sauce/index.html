@@ -1,0 +1,1032 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Homemade Tomato Sauce — Waypoints Recipes</title>
+<link rel="stylesheet" href="../../assets/page.css" />
+<script type="application/json" id="page-meta">
+{
+  "title": "Homemade Tomato Sauce",
+  "description": "Based on Marcella Hazan's famous recipe, this simple, rich homemade tomato sauce simmers tomatoes with butter, olive oil, onion, and garlic into a velvety classic.",
+  "tags": [
+    "sauce",
+    "italian",
+    "stovetop",
+    "vegetarian"
+  ],
+  "date": "2026-02-14",
+  "prepTime": "15 min",
+  "cookTime": "2 hr 15 min",
+  "totalTime": "2 hr 30 min",
+  "servings": "1 batch",
+  "equipment": [
+    "Stove",
+    "Dutch Oven or Saucepan",
+    "Cutting Board",
+    "Chef's Knife",
+    "Wooden Spoon / Masher"
+  ],
+  "image": "media/original.webp"
+}
+</script>
+<style>
+  :root {
+    --bg: #faf7f0;
+    --surface: #ffffff;
+    --surface-soft: #f3efe4;
+    --ink: #1f2b24;
+    --ink-2: #3d4a42;
+    --ink-muted: #647068;
+    --border: #e4ded0;
+    --border-strong: #cfc7b5;
+    --accent: #235347;
+    --accent-dark: #193d34;
+    --accent-soft: rgba(35, 83, 71, 0.09);
+    --gold: #c88a2b;
+    --gold-soft: rgba(200, 138, 43, 0.14);
+    --stamp: #b33a3a;
+    --serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --radius-sm: 0.5rem;
+    --radius-md: 0.85rem;
+    --shadow-sm: 0 1px 3px rgba(31, 43, 36, 0.07);
+    --shadow-md: 0 8px 24px rgba(31, 43, 36, 0.09);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .topbar-wrap {
+    background: #1f2b24;
+    border-bottom: 1px solid rgba(232, 228, 214, 0.14);
+  }
+
+  .kb-topbar {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: var(--mono);
+    font-size: 0.82rem;
+    font-weight: 500;
+    text-decoration: none;
+    color: #1f2b24;
+    background: #d9a441;
+    padding: 0.5rem 1rem;
+    border-radius: 0 0 4px 0;
+  }
+
+  .kb-topbar:hover { opacity: 0.9; }
+
+  .jump-bar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(250, 247, 240, 0.95);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .jump-bar-inner {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0.55rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem;
+  }
+
+  .jump-links {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .jump-links::-webkit-scrollbar { display: none; }
+
+  .jump-pill {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+    text-decoration: none;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--ink);
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    border-radius: 999px;
+    padding: 0.42rem 0.85rem;
+    min-height: 38px;
+    transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  }
+
+  .jump-pill:hover,
+  .jump-pill:focus-visible {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+    outline: none;
+  }
+
+  .awake-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    white-space: nowrap;
+    font-family: var(--mono);
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--ink-2);
+    background: var(--surface-soft);
+    border: 1px solid var(--border-strong);
+    border-radius: 999px;
+    padding: 0.42rem 0.8rem;
+    min-height: 38px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .awake-btn[aria-pressed="true"] {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+
+  .recipe-shell {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem 4rem;
+  }
+
+  .recipe-hero {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-bottom: 1.75rem;
+    align-items: center;
+  }
+
+  .tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.7rem;
+  }
+
+  .tag-badge {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+
+  h1 {
+    font-family: var(--serif);
+    font-size: clamp(1.95rem, 6vw, 2.95rem);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 0.65rem;
+    color: var(--ink);
+  }
+
+  .lede {
+    font-size: 1.02rem;
+    color: var(--ink-2);
+    margin: 0 0 1.1rem;
+    max-width: 58ch;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    text-decoration: none;
+    font-family: var(--sans);
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0.62rem 1.05rem;
+    min-height: 44px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  .btn:hover { background: var(--surface-soft); }
+
+  .btn-primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+
+  .btn-primary:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+  .btn-ghost { background: transparent; color: var(--ink-2); }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+
+  .stat-tile {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 0.7rem 0.85rem;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .stat-label {
+    display: block;
+    font-family: var(--mono);
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-muted);
+    margin-bottom: 0.15rem;
+  }
+
+  .stat-value { font-weight: 700; font-size: 1rem; color: var(--ink); }
+
+  .hero-media {
+    margin: 0;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-md);
+  }
+
+  .hero-media img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    max-height: 380px;
+    object-fit: cover;
+    display: block;
+  }
+
+  .cooking-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    align-items: start;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 1.25rem;
+    box-shadow: var(--shadow-sm);
+    scroll-margin-top: 4.5rem;
+  }
+
+  .card + .card { margin-top: 1.25rem; }
+
+  .section-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 0.75rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.7rem;
+    border-bottom: 1px dashed var(--border-strong);
+  }
+
+  .section-head h2 { font-family: var(--serif); font-size: 1.4rem; margin: 0; color: var(--ink); }
+
+  .section-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-family: var(--mono);
+    font-size: 0.76rem;
+    color: var(--ink-muted);
+  }
+
+  .cross-jump {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .cross-jump:hover { text-decoration: underline; }
+
+  .equipment-list, .ingredient-list, .steps-list { list-style: none; margin: 0; padding: 0; }
+  .equipment-list { display: grid; gap: 0.5rem; }
+
+  .equip-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.7rem;
+    padding: 0.6rem 0.75rem;
+    border-radius: var(--radius-sm);
+    background: var(--surface-soft);
+    border: 1px solid transparent;
+    cursor: pointer;
+    min-height: 44px;
+  }
+
+  .equip-item:hover { border-color: var(--border-strong); }
+
+  .equip-item input[type="checkbox"] {
+    margin-top: 0.2rem;
+    width: 1.15rem;
+    height: 1.15rem;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+
+  .equip-item.checked { opacity: 0.58; }
+  .equip-item.checked .equip-name { text-decoration: line-through; }
+  .equip-name { font-weight: 600; color: var(--ink); display: block; line-height: 1.3; }
+  .equip-note { font-size: 0.84rem; color: var(--ink-muted); display: block; line-height: 1.35; }
+
+  .scaler-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.9rem;
+    padding: 0.55rem 0.75rem;
+    background: var(--surface-soft);
+    border-radius: var(--radius-sm);
+  }
+
+  .scaler-label {
+    font-family: var(--mono);
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--ink-muted);
+  }
+
+  .scaler-group { display: inline-flex; gap: 0.3rem; }
+
+  .scale-btn {
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    font-weight: 600;
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--border-strong);
+    border-radius: 6px;
+    padding: 0.35rem 0.7rem;
+    min-height: 36px;
+    cursor: pointer;
+  }
+
+  .scale-btn[aria-pressed="true"] {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+
+  .ingredient-item { border-bottom: 1px solid var(--border); }
+  .ingredient-item:last-child { border-bottom: none; }
+
+  .ingredient-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8rem;
+    padding: 0.72rem 0.35rem;
+    min-height: 48px;
+    cursor: pointer;
+  }
+
+  .ingredient-label input[type="checkbox"] {
+    margin-top: 0.2rem;
+    width: 1.25rem;
+    height: 1.25rem;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+
+  .ingredient-label.checked { opacity: 0.52; text-decoration: line-through; }
+  .qty { font-weight: 700; color: var(--accent-dark); }
+  .ing-note { color: var(--ink-muted); font-size: 0.88em; }
+  .ing-note a, .notes-list a { color: var(--accent); font-weight: 600; }
+
+  .steps-list { display: flex; flex-direction: column; gap: 0.85rem; }
+
+  .step-card {
+    display: flex;
+    gap: 0.9rem;
+    align-items: flex-start;
+    padding: 1rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: var(--bg);
+    cursor: pointer;
+  }
+
+  .step-card:hover { border-color: var(--border-strong); }
+  .step-card.done { opacity: 0.6; background: var(--surface-soft); }
+  .step-card.done .step-text { text-decoration: line-through; }
+
+  .step-num {
+    flex-shrink: 0;
+    width: 2.1rem;
+    height: 2.1rem;
+    border-radius: 999px;
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    font-family: var(--mono);
+    font-size: 0.9rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface);
+    margin-top: 0.1rem;
+  }
+
+  .step-card.done .step-num { background: var(--accent); color: #ffffff; }
+  .step-body { flex: 1; min-width: 0; }
+  .step-title { font-weight: 700; font-size: 1rem; color: var(--ink); margin: 0 0 0.25rem; }
+  .step-text { margin: 0; color: var(--ink-2); font-size: 1rem; line-height: 1.62; }
+
+  .step-tip {
+    margin: 0.55rem 0 0;
+    padding: 0.5rem 0.7rem;
+    font-size: 0.88rem;
+    color: var(--ink-2);
+    background: var(--gold-soft);
+    border-left: 3px solid var(--gold);
+    border-radius: 0 4px 4px 0;
+  }
+
+  .notes-list { margin: 0 0 1.15rem; padding-left: 1.2rem; color: var(--ink-2); }
+  .notes-list li { margin-bottom: 0.45rem; }
+
+  .nutrition-box {
+    border-top: 1px dashed var(--border-strong);
+    padding-top: 1rem;
+  }
+
+  .nutrition-box summary {
+    font-family: var(--mono);
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--ink);
+    cursor: pointer;
+    padding: 0.25rem 0;
+  }
+
+  .nutrition-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(115px, 1fr));
+    gap: 0.55rem;
+    margin-top: 0.75rem;
+  }
+
+  .nutri-cell {
+    background: var(--surface-soft);
+    border-radius: var(--radius-sm);
+    padding: 0.55rem 0.7rem;
+  }
+
+  .nutri-label { display: block; font-size: 0.74rem; color: var(--ink-muted); }
+  .nutri-val { font-family: var(--mono); font-weight: 700; font-size: 0.92rem; color: var(--ink); }
+
+  .source-footer {
+    margin-top: 1.1rem;
+    padding-top: 0.85rem;
+    border-top: 1px solid var(--border);
+    font-family: var(--mono);
+    font-size: 0.78rem;
+    color: var(--ink-muted);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+
+  .source-footer a { color: var(--accent); }
+
+  @media (min-width: 720px) {
+    .recipe-shell { padding: 2rem 1.5rem 4.5rem; }
+    .stats-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .recipe-hero { grid-template-columns: 1.25fr 0.95fr; gap: 2rem; }
+    .hero-media img { aspect-ratio: 4 / 3; max-height: 380px; }
+  }
+
+  @media (min-width: 880px) {
+    .cooking-layout {
+      grid-template-columns: minmax(300px, 0.92fr) minmax(0, 1.28fr);
+      gap: 1.75rem;
+    }
+    .side-col { position: sticky; top: 4.25rem; }
+  }
+
+  @media print {
+    body { background: #ffffff; color: #000000; font-size: 11pt; }
+    .topbar-wrap, .jump-bar, .hero-actions, .scaler-row, .cross-jump { display: none !important; }
+    .recipe-shell { max-width: 100%; padding: 0; }
+    .recipe-hero { grid-template-columns: 1.4fr 0.8fr; gap: 1rem; margin-bottom: 1rem; }
+    .cooking-layout { grid-template-columns: 0.9fr 1.3fr; gap: 1rem; }
+    .side-col { position: static; }
+    .card, .stat-tile, .step-card { box-shadow: none; break-inside: avoid; border-color: #cccccc; }
+    .hero-media img { max-height: 200px; }
+  }
+</style>
+</head>
+<body>
+<div class="topbar-wrap">
+  <a class="kb-topbar" href="../../index.html">← Waypoints Recipes</a>
+</div>
+
+<nav class="jump-bar" aria-label="Jump to recipe sections">
+  <div class="jump-bar-inner">
+    <div class="jump-links">
+      <a class="jump-pill" href="#equipment">Equipment</a>
+      <a class="jump-pill" href="#ingredients">Ingredients</a>
+      <a class="jump-pill" href="#instructions">Instructions</a>
+      <a class="jump-pill" href="#notes">Notes &amp; Nutrition</a>
+    </div>
+    <button type="button" id="awake-toggle" class="awake-btn" aria-pressed="false" title="Keep screen awake while cooking">
+      ☀ Awake
+    </button>
+  </div>
+</nav>
+
+<main class="recipe-shell">
+  <header class="recipe-hero">
+    <div class="hero-copy">
+      <div class="tag-row">
+        <span class="tag-badge">sauce</span>
+        <span class="tag-badge">italian</span>
+        <span class="tag-badge">stovetop</span>
+        <span class="tag-badge">vegetarian</span>
+      </div>
+      <h1>Homemade Tomato Sauce</h1>
+      <p class="lede">Based on Marcella Hazan&#x27;s famous recipe, this simple, rich homemade tomato sauce simmers tomatoes with butter, olive oil, onion, and garlic into a velvety classic.</p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#ingredients">Jump to Ingredients ↓</a>
+        <a class="btn" href="#instructions">Jump to Steps ↓</a>
+        <button type="button" class="btn btn-ghost" id="print-btn">Print</button>
+        <button type="button" class="btn btn-ghost" id="reset-btn">Reset</button>
+      </div>
+
+      <div class="stats-grid" aria-label="Recipe timing and yield">
+        <div class="stat-tile">
+          <span class="stat-label">Prep</span>
+          <span class="stat-value">15 min</span>
+        </div>
+        <div class="stat-tile">
+          <span class="stat-label">Cook</span>
+          <span class="stat-value">2 hr 15 min</span>
+        </div>
+        <div class="stat-tile">
+          <span class="stat-label">Total</span>
+          <span class="stat-value">2 hr 30 min</span>
+        </div>
+        <div class="stat-tile">
+          <span class="stat-label">Servings</span>
+          <span class="stat-value" id="servings-display" data-batch-label="batch">1 batch</span>
+        </div>
+      </div>
+    </div>
+
+    <figure class="hero-media">
+      <img src="media/original.webp" alt="Rich simmering homemade tomato sauce with fresh basil" />
+    </figure>
+  </header>
+
+  <div class="cooking-layout">
+    <div class="side-col">
+      <section class="card" id="equipment" aria-labelledby="equipment-heading">
+        <div class="section-head">
+          <h2 id="equipment-heading">Kitchen Equipment</h2>
+          <span class="section-meta">
+            <span id="equip-count">0 / 5</span>
+            <a class="cross-jump" href="#ingredients">Ingredients ↓</a>
+          </span>
+        </div>
+        <ul class="equipment-list">
+          <li>
+            <label class="equip-item">
+              <input type="checkbox" data-equip="0" />
+              <span>
+                <span class="equip-name">Stove</span>
+                <span class="equip-note">For simmering the sauce low and slow (and blanching fresh tomatoes)</span>
+              </span>
+            </label>
+          </li>
+          <li>
+            <label class="equip-item">
+              <input type="checkbox" data-equip="1" />
+              <span>
+                <span class="equip-name">Dutch Oven or Large Saucepan</span>
+                <span class="equip-note">Heavy-bottomed pot for 1½–2½ hour uncovered simmer</span>
+              </span>
+            </label>
+          </li>
+          <li>
+            <label class="equip-item">
+              <input type="checkbox" data-equip="2" />
+              <span>
+                <span class="equip-name">Cutting Board &amp; Chef&#x27;s Knife</span>
+                <span class="equip-note">For halving onions, smashing garlic, and chopping tomatoes/basil</span>
+              </span>
+            </label>
+          </li>
+          <li>
+            <label class="equip-item">
+              <input type="checkbox" data-equip="3" />
+              <span>
+                <span class="equip-name">Wooden Spoon or Potato Masher</span>
+                <span class="equip-note">For stirring occasionally and mashing softened tomatoes</span>
+              </span>
+            </label>
+          </li>
+          <li>
+            <label class="equip-item">
+              <input type="checkbox" data-equip="4" />
+              <span>
+                <span class="equip-name">Large Pot, Slotted Spoon &amp; Ice-Bath Bowl (if using fresh tomatoes)</span>
+                <span class="equip-note">For blanching and peeling fresh plum tomatoes</span>
+              </span>
+            </label>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card" id="ingredients" aria-labelledby="ingredients-heading">
+        <div class="section-head">
+          <h2 id="ingredients-heading">Ingredients</h2>
+          <span class="section-meta">
+            <span id="ing-count">0 / 8</span>
+            <a class="cross-jump" href="#instructions">Steps ↓</a>
+          </span>
+        </div>
+
+        <div class="scaler-row">
+          <span class="scaler-label">Scale batch</span>
+          <div class="scaler-group" role="group" aria-label="Scale recipe servings">
+            <button type="button" class="scale-btn" data-scale="0.5" aria-pressed="false">½×</button>
+            <button type="button" class="scale-btn" data-scale="1" aria-pressed="true">1×</button>
+            <button type="button" class="scale-btn" data-scale="2" aria-pressed="false">2×</button>
+          </div>
+        </div>
+
+        <ul class="ingredient-list">
+          <li class="ingredient-item">
+            <label class="ingredient-label">
+              <input type="checkbox" data-ing="0" />
+              <span><span class="qty" data-base-qty="4" data-singular="pound" data-plural="pounds">4 pounds</span> fresh plum tomatoes <span class="ing-note">(or two 28 oz (794 g) cans whole peeled plum tomatoes)</span></span>
+            </label>
+          </li>
+          <li class="ingredient-item">
+            <label class="ingredient-label">
+              <input type="checkbox" data-ing="1" />
+              <span><span class="qty" data-base-qty="6" data-singular="tablespoon" data-plural="tablespoons">6 tablespoons</span> butter</span>
+            </label>
+          </li>
+          <li class="ingredient-item">
+            <label class="ingredient-label">
+              <input type="checkbox" data-ing="2" />
+              <span><span class="qty" data-base-qty="4" data-singular="tablespoon" data-plural="tablespoons">4 tablespoons</span> olive oil</span>
+            </label>
+          </li>
+          <li class="ingredient-item">
+            <label class="ingredient-label">
+              <input type="checkbox" data-ing="3" />
+              <span><span class="qty" data-base-qty="2" data-singular="medium yellow onion" data-plural="medium yellow onions">2 medium yellow onions</span> <span class="ing-note">(peeled and cut in half)</span></span>
+            </label>
+          </li>
+          <li class="ingredient-item">
+            <label class="ingredient-label">
+              <input type="checkbox" data-ing="4" />
+              <span><span class="qty" data-base-qty="4" data-singular="clove" data-plural="cloves">4 cloves</span> garlic <span class="ing-note">(peeled and smashed)</span></span>
+            </label>
+          </li>
+          <li class="ingredient-item">
+            <label class="ingredient-label">
+              <input type="checkbox" data-ing="5" />
+              <span><span class="qty" data-base-qty="1.25" data-singular="teaspoon" data-plural="teaspoons">1 ¼ teaspoons</span> salt</span>
+            </label>
+          </li>
+          <li class="ingredient-item">
+            <label class="ingredient-label">
+              <input type="checkbox" data-ing="6" />
+              <span><span class="qty" data-base-qty="1" data-singular="teaspoon" data-plural="teaspoons">1 teaspoon</span> sugar</span>
+            </label>
+          </li>
+          <li class="ingredient-item">
+            <label class="ingredient-label">
+              <input type="checkbox" data-ing="7" />
+              <span><span class="qty" data-base-qty="2" data-singular="tablespoon" data-plural="tablespoons">2 tablespoons</span> fresh basil <span class="ing-note">(chopped, stirred in right before serving)</span></span>
+            </label>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="main-col">
+      <section class="card" id="instructions" aria-labelledby="instructions-heading">
+        <div class="section-head">
+          <h2 id="instructions-heading">Instructions</h2>
+          <span class="section-meta">
+            <span id="step-count">0 / 3 done</span>
+            <a class="cross-jump" href="#ingredients">↑ Ingredients</a>
+          </span>
+        </div>
+
+        <ol class="steps-list">
+          <li class="step-card" data-step="0" tabindex="0" role="checkbox" aria-checked="false">
+            <span class="step-num" aria-hidden="true">1</span>
+            <div class="step-body">
+              <p class="step-title">Blanch &amp; peel (fresh tomatoes only)</p>
+              <p class="step-text">If using fresh tomatoes: bring a large pot of water to a rolling boil and fill a large bowl halfway with ice cubes and cold water. Using a sharp knife, cut a ¼-inch (6 mm) deep X on one end of each tomato. Place scored tomatoes into the boiling water for 1 to 2 minutes until skins wrinkle and split (don&#x27;t overcook or they&#x27;ll become hard to handle). Lift out with a slotted spoon, plunge into the ice bath to cool, then transfer to a cutting board and peel off the skins.</p>
+              <p class="step-tip"><strong>Tip:</strong> Using canned whole peeled plum tomatoes? Skip straight to Step 2.</p>
+            </div>
+          </li>
+          <li class="step-card" data-step="1" tabindex="0" role="checkbox" aria-checked="false">
+            <span class="step-num" aria-hidden="true">2</span>
+            <div class="step-body">
+              <p class="step-title">Chop tomatoes into the pot</p>
+              <p class="step-text">Cut the tomatoes into ½-inch (13 mm) chunks, discarding the cores, and transfer them along with all of their juices into a Dutch oven or heavy saucepan.</p>
+            </div>
+          </li>
+          <li class="step-card" data-step="2" tabindex="0" role="checkbox" aria-checked="false">
+            <span class="step-num" aria-hidden="true">3</span>
+            <div class="step-body">
+              <p class="step-title">Simmer, mash &amp; finish with basil</p>
+              <p class="step-text">Add the butter, olive oil, halved onions, smashed garlic, salt, and sugar to the pot. Bring to a gentle boil, then reduce heat to low and simmer uncovered for 1½ to 2½ hours, stirring occasionally and mashing the tomatoes, until the sauce is thick and no longer watery. Remove and discard the onion halves. Use a wooden spoon or potato masher to mash any remaining large tomato and garlic chunks into a slightly chunky, thick sauce. Taste, adjust seasoning if needed, and stir in the chopped basil right before serving.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="card" id="notes" aria-labelledby="notes-heading">
+        <div class="section-head">
+          <h2 id="notes-heading">Notes &amp; Nutrition</h2>
+          <a class="cross-jump" href="#equipment">↑ Top</a>
+        </div>
+
+        <ul class="notes-list">
+          <li>Works great as the homemade marinara base for <a href="../chicken-parmesan/">Chicken Parmesan</a> or tossed over pasta.</li>
+          <li>Discard the halved onions at the end of simmering—they infuse sweet, mellow depth into the butter-tomato base without needing to be diced.</li>
+          <li>Tap any equipment item, ingredient, or step to check it off—progress saves automatically in this browser.</li>
+        </ul>
+
+        <details class="nutrition-box" open>
+          <summary>Nutrition Facts (per serving)</summary>
+          <div class="nutrition-grid">
+            <div class="nutri-cell">
+              <span class="nutri-label">Calories</span>
+              <span class="nutri-val">256 kcal</span>
+            </div>
+            <div class="nutri-cell">
+              <span class="nutri-label">Protein</span>
+              <span class="nutri-val">3 g</span>
+            </div>
+            <div class="nutri-cell">
+              <span class="nutri-label">Total Fat</span>
+              <span class="nutri-val">21 g</span>
+            </div>
+            <div class="nutri-cell">
+              <span class="nutri-label">Sat. Fat</span>
+              <span class="nutri-val">9 g</span>
+            </div>
+            <div class="nutri-cell">
+              <span class="nutri-label">Carbs</span>
+              <span class="nutri-val">17 g</span>
+            </div>
+            <div class="nutri-cell">
+              <span class="nutri-label">Fiber</span>
+              <span class="nutri-val">4 g</span>
+            </div>
+            <div class="nutri-cell">
+              <span class="nutri-label">Sugar</span>
+              <span class="nutri-val">10 g</span>
+            </div>
+            <div class="nutri-cell">
+              <span class="nutri-label">Cholesterol</span>
+              <span class="nutri-val">31 mg</span>
+            </div>
+            <div class="nutri-cell">
+              <span class="nutri-label">Sodium</span>
+              <span class="nutri-val">503 mg</span>
+            </div>
+          </div>
+        </details>
+
+        <div class="source-footer">
+          <span>Original recipe: <a href="https://www.onceuponachef.com/recipes/tomato-sauce-basil.html" target="_blank" rel="noopener noreferrer">Once Upon a Chef</a></span>
+          <span>Updated 2026-02-14</span>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<script>
+(function () {
+  const STORAGE_KEY = 'waypoints-recipes:homemade-tomato-sauce';
+
+  const equipBoxes = [...document.querySelectorAll('input[data-equip]')];
+  const ingBoxes = [...document.querySelectorAll('input[data-ing]')];
+  const stepCards = [...document.querySelectorAll('.step-card[data-step]')];
+  const scaleBtns = [...document.querySelectorAll('.scale-btn[data-scale]')];
+  const qtyEls = [...document.querySelectorAll('.qty[data-base-qty]')];
+  const servingsEl = document.getElementById('servings-display');
+  const equipCountEl = document.getElementById('equip-count');
+  const ingCountEl = document.getElementById('ing-count');
+  const stepCountEl = document.getElementById('step-count');
+  const resetBtn = document.getElementById('reset-btn');
+  const printBtn = document.getElementById('print-btn');
+  const awakeBtn = document.getElementById('awake-toggle');
+
+  let state = { scale: 1, equip: [], ing: [], steps: [] };
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === 'object') {
+          state = {
+            scale: Number(parsed.scale) || 1,
+            equip: Array.isArray(parsed.equip) ? parsed.equip : [],
+            ing: Array.isArray(parsed.ing) ? parsed.ing : [],
+            steps: Array.isArray(parsed.steps) ? parsed.steps : []
+          };
+        }
+      }
+    } catch (_) {}
+  }
+
+  function saveState() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (_) {}
+  }
+
+  function formatQuantity(val) {
+    const rounded = Math.round(val * 1000) / 1000;
+    const whole = Math.floor(rounded + 1e-6);
+    const frac = rounded - whole;
+    const fractions = [[1/8,'⅛'],[1/4,'¼'],[1/3,'⅓'],[3/8,'⅜'],[1/2,'½'],[5/8,'⅝'],[2/3,'⅔'],[3/4,'¾'],[7/8,'⅞']];
+    for (const [f, sym] of fractions) {
+      if (Math.abs(frac - f) < 0.03) return whole > 0 ? `${whole} ${sym}` : sym;
+    }
+    return frac < 0.01 ? String(whole) : String(Math.round(rounded * 100) / 100);
+  }
+
+  function applyScale(scale) {
+    state.scale = scale;
+    scaleBtns.forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.scale) === scale)));
+    qtyEls.forEach((el) => {
+      const base = Number(el.dataset.baseQty);
+      if (!Number.isFinite(base)) return;
+      const scaled = base * scale;
+      const singular = el.dataset.singular || '';
+      const plural = el.dataset.plural || singular;
+      const unit = scaled <= 1.001 ? singular : plural;
+      el.textContent = unit ? `${formatQuantity(scaled)} ${unit}` : formatQuantity(scaled);
+    });
+    if (servingsEl) {
+      const baseServings = Number(servingsEl.dataset.baseServings);
+      if (Number.isFinite(baseServings)) {
+        servingsEl.textContent = formatQuantity(baseServings * scale);
+      } else if (servingsEl.dataset.batchLabel) {
+        const label = scale <= 1.001 ? 'batch' : 'batches';
+        servingsEl.textContent = `${formatQuantity(scale)} ${label}`;
+      }
+    }
+  }
+
+  function renderChecks() {
+    equipBoxes.forEach((box) => {
+      const checked = state.equip.includes(Number(box.dataset.equip));
+      box.checked = checked;
+      box.closest('.equip-item')?.classList.toggle('checked', checked);
+    });
+    ingBoxes.forEach((box) => {
+      const checked = state.ing.includes(Number(box.dataset.ing));
+      box.checked = checked;
+      box.closest('.ingredient-label')?.classList.toggle('checked', checked);
+    });
+    stepCards.forEach((card) => {
+      const idx = Number(card.dataset.step);
+      const done = state.steps.includes(idx);
+      card.classList.toggle('done', done);
+      card.setAttribute('aria-checked', String(done));
+      const badge = card.querySelector('.step-num');
+      if (badge) badge.textContent = done ? '✓' : String(idx + 1);
+    });
+    if (equipCountEl) equipCountEl.textContent = `${state.equip.length} / ${equipBoxes.length}`;
+    if (ingCountEl) ingCountEl.textContent = `${state.ing.length} / ${ingBoxes.length}`;
+    if (stepCountEl) stepCountEl.textContent = `${state.steps.length} / ${stepCards.length} done`;
+  }
+
+  equipBoxes.forEach((box) => box.addEventListener('change', () => {
+    const idx = Number(box.dataset.equip);
+    state.equip = box.checked ? [...new Set([...state.equip, idx])] : state.equip.filter((i) => i !== idx);
+    renderChecks(); saveState();
+  }));
+
+  ingBoxes.forEach((box) => box.addEventListener('change', () => {
+    const idx = Number(box.dataset.ing);
+    state.ing = box.checked ? [...new Set([...state.ing, idx])] : state.ing.filter((i) => i !== idx);
+    renderChecks(); saveState();
+  }));
+
+  function toggleStep(card) {
+    const idx = Number(card.dataset.step);
+    state.steps = state.steps.includes(idx) ? state.steps.filter((i) => i !== idx) : [...state.steps, idx];
+    renderChecks(); saveState();
+  }
+
+  stepCards.forEach((card) => {
+    card.addEventListener('click', () => toggleStep(card));
+    card.addEventListener('keydown', (e) => {
+      if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); toggleStep(card); }
+    });
+  });
+
+  scaleBtns.forEach((btn) => btn.addEventListener('click', () => {
+    applyScale(Number(btn.dataset.scale) || 1); saveState();
+  }));
+
+  if (resetBtn) resetBtn.addEventListener('click', () => {
+    state = { scale: 1, equip: [], ing: [], steps: [] };
+    applyScale(1); renderChecks();
+    try { localStorage.removeItem(STORAGE_KEY); } catch (_) {}
+  });
+
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+
+  let wakeLock = null;
+  if (awakeBtn) {
+    if (!('wakeLock' in navigator)) {
+      awakeBtn.hidden = true;
+    } else {
+      awakeBtn.addEventListener('click', async () => {
+        if (wakeLock) {
+          try { await wakeLock.release(); } catch (_) {}
+          wakeLock = null;
+          awakeBtn.setAttribute('aria-pressed', 'false');
+          awakeBtn.textContent = '☀ Awake';
+          return;
+        }
+        try {
+          wakeLock = await navigator.wakeLock.request('screen');
+          awakeBtn.setAttribute('aria-pressed', 'true');
+          awakeBtn.textContent = '☀ Awake On';
+          wakeLock.addEventListener('release', () => {
+            wakeLock = null;
+            awakeBtn.setAttribute('aria-pressed', 'false');
+            awakeBtn.textContent = '☀ Awake';
+          });
+        } catch (_) {}
+      });
+    }
+  }
+
+  loadState();
+  applyScale(state.scale);
+  renderChecks();
+})();
+</script>
+</body>
+</html>
